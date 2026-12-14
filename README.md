@@ -1,3 +1,4 @@
+HEAD
 # Simulador Financiero en 3 Capas
 
 ## Integrantes
@@ -14,3 +15,6 @@ Desarrollar una solución informática modular que permita a los emprendedores r
 
 ## Fecha
 13 de diciembre de 2026
+
+
+f01d5ebec8c916c8198a919785ca554c760902c1
